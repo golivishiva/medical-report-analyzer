@@ -1,0 +1,14 @@
+streamlit==1.31.0
+pytesseract==0.3.10
+Pillow==10.2.0
+PyPDF2==3.0.1
+pandas==2.2.0
+plotly==5.18.0
+chromadb==0.4.22
+langchain==0.1.5
+langchain-community==0.0.19
+ollama==0.1.6
+sqlalchemy==2.0.25
+python-dotenv==1.0.1
+requests==2.31.0
+opencv-python==4.9.0.80
